@@ -47,5 +47,13 @@
     "postcss": "^8.4.17",
     "ts-jest": "^29.0.3",
     "vue-jest": "^3.0.4"
+  },
+  "resolutions": {
+    "node-forge": "^1.4.4",
+    "http-proxy-middleware": "^2.0.12"
+  },
+  "overrides": {
+    "node-forge": "^1.4.4",
+    "http-proxy-middleware": "^2.0.12"
   }
 }
